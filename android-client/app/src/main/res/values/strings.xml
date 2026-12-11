@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Авиа ПЦС</string>
+    <string name="login">Войти</string>
+    <string name="email">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="analytics">Аналитика</string>
+    <string name="bookings">Бронирования</string>
+    <string name="references">Справочники</string>
+    <string name="bulk_csv">Массовые операции и CSV</string>
+    <string name="users">Пользователи</string>
+    <string name="audit">Аудит</string>
+    <string name="logout">Выйти</string>
+</resources>
