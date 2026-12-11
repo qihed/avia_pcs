@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <EditText android:id="@+id/flightNumber" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Номер рейса (например, SU100)" android:inputType="textCapCharacters" />
+
+        <EditText android:id="@+id/flightAirline" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Авиакомпания" android:inputType="textCapWords" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <EditText android:id="@+id/flightFrom" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginEnd="6dp"
+                android:hint="Вылет (SVO)" android:inputType="textCapCharacters" />
+            <EditText android:id="@+id/flightTo" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:background="@drawable/avia_input" android:padding="12dp"
+                android:hint="Прилёт (LED)" android:inputType="textCapCharacters" />
+        </LinearLayout>
+
+        <EditText android:id="@+id/flightDepTime" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Вылет (2026-12-20T10:30)" android:inputType="text" />
+
+        <EditText android:id="@+id/flightArrTime" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Прилёт (2026-12-20T12:00)" android:inputType="text" />
+
+        <EditText android:id="@+id/flightAircraft" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Тип ВС (Airbus A320)" android:inputType="text" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <EditText android:id="@+id/flightSeats" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginEnd="6dp"
+                android:hint="Мест (180)" android:inputType="number" />
+            <EditText android:id="@+id/flightBasePrice" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:background="@drawable/avia_input" android:padding="12dp"
+                android:hint="Базовая цена" android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <Spinner android:id="@+id/flightStatus" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="8dp" />
+
+        <CheckBox android:id="@+id/flightActive" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Рейс активен (открыт для продажи)" android:checked="true" />
+
+        <TextView android:id="@+id/flightFormError" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/danger" android:visibility="gone" android:layout_marginTop="6dp" />
+    </LinearLayout>
+</ScrollView>

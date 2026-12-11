@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <EditText
+        android:id="@+id/userLoginInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/avia_input"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:hint="Логин (например, operator@avia.local)"
+        android:inputType="textEmailAddress" />
+
+    <EditText
+        android:id="@+id/userDisplayNameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/avia_input"
+        android:padding="12dp"
+        android:layout_marginBottom="10dp"
+        android:hint="Отображаемое имя"
+        android:inputType="textPersonName|textCapWords" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Роли"
+        android:textColor="@color/muted"
+        android:textSize="12sp" />
+
+    <CheckBox
+        android:id="@+id/roleModeratorBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Модератор (MODERATOR)"
+        android:checked="true" />
+
+    <CheckBox
+        android:id="@+id/roleAdminBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Администратор (ADMIN)" />
+
+    <CheckBox
+        android:id="@+id/userEnabledBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Учётная запись активна"
+        android:checked="true"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/userFormError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/danger"
+        android:visibility="gone"
+        android:layout_marginTop="6dp" />
+</LinearLayout>

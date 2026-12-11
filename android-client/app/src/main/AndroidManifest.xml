@@ -5,6 +5,12 @@
         android:icon="@android:drawable/ic_menu_compass" android:label="@string/app_name"
         android:supportsRtl="true" android:theme="@style/Theme.AviaPcs"
         android:usesCleartextTraffic="false">
+        <activity android:name=".ui.AuditActivity" android:exported="false" />
+        <activity android:name=".ui.UsersActivity" android:exported="false" />
+        <activity android:name=".ui.CsvActivity" android:exported="false" />
+        <activity android:name=".ui.ReferencesActivity" android:exported="false" />
+        <activity android:name=".ui.BookingFormActivity" android:exported="false" />
+        <activity android:name=".ui.BookingDetailActivity" android:exported="false" />
         <activity android:name=".ui.ModuleActivity" android:exported="false" />
         <activity android:name=".ui.BookingsActivity" android:exported="false" />
         <activity android:name=".ui.DashboardActivity" android:exported="false" />

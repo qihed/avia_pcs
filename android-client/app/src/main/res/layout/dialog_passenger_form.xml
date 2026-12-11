@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <EditText android:id="@+id/pLastName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Фамилия *" android:inputType="textPersonName|textCapWords" />
+
+        <EditText android:id="@+id/pFirstName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Имя *" android:inputType="textPersonName|textCapWords" />
+
+        <EditText android:id="@+id/pMiddleName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Отчество" android:inputType="textPersonName|textCapWords" />
+
+        <EditText android:id="@+id/pBirthDate" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Дата рождения (1995-05-15) *" android:inputType="text" />
+
+        <Spinner android:id="@+id/pDocType" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="8dp" />
+
+        <EditText android:id="@+id/pDocNumber" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Номер документа *" android:inputType="text" />
+
+        <EditText android:id="@+id/pEmail" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Email *" android:inputType="textEmailAddress" />
+
+        <EditText android:id="@+id/pPhone" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/avia_input" android:padding="12dp" android:layout_marginBottom="8dp"
+            android:hint="Телефон (+7 999 123-45-67) *" android:inputType="phone" />
+
+        <TextView android:id="@+id/pFormError" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/danger" android:visibility="gone" android:layout_marginTop="6dp" />
+    </LinearLayout>
+</ScrollView>

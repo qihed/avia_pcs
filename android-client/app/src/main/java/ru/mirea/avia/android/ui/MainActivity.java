@@ -23,20 +23,16 @@ public final class MainActivity extends SecureActivity {
                 "\nРоль: " + (u.isAdmin() ? "Администратор" : "Модератор"));
         findViewById(R.id.dashboardButton).setOnClickListener(v -> open(DashboardActivity.class));
         findViewById(R.id.bookingsButton).setOnClickListener(v -> open(BookingsActivity.class));
-        linkModule(R.id.referenceButton, "Справочники: рейсы и пассажиры");
-        linkModule(R.id.bulkButton, "Массовые операции и CSV");
-        linkModule(R.id.usersButton, "Управление пользователями");
-        linkModule(R.id.auditButton, "Журнал аудита");
+        findViewById(R.id.referenceButton).setOnClickListener(v -> open(ReferencesActivity.class));
+        findViewById(R.id.bulkButton).setOnClickListener(v -> open(CsvActivity.class));
+        findViewById(R.id.usersButton).setOnClickListener(v -> open(UsersActivity.class));
+        findViewById(R.id.auditButton).setOnClickListener(v -> open(AuditActivity.class));
         findViewById(R.id.usersButton).setVisibility(u.isAdmin() ? View.VISIBLE : View.GONE);
         findViewById(R.id.auditButton).setVisibility(u.isAdmin() ? View.VISIBLE : View.GONE);
         findViewById(R.id.changePasswordButton).setOnClickListener(v -> changePassword());
         findViewById(R.id.logoutButton).setOnClickListener(v -> logout());
     }
     private void open(Class<?> type) { startActivity(new Intent(this, type)); }
-    private void linkModule(int button, String title) {
-        findViewById(button).setOnClickListener(v ->
-                startActivity(new Intent(this, ModuleActivity.class).putExtra("title", title)));
-    }
     private static String value(TextView view) { return view.getText()==null ? "" : view.getText().toString(); }
     private void changePassword() {
         View view = getLayoutInflater().inflate(R.layout.dialog_change_password, null, false);
